@@ -1,0 +1,96 @@
+@charset "UTF-8";
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 17px;
+  padding: 0px;
+  background-color: #f7ebdf;
+}
+
+header {
+  background-color: #372414;
+  padding: 0px 20px;
+}
+
+nav {
+  display: flex;              
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  width: 200px;
+  height: auto;          
+  display: block;             
+}
+
+.menu{          
+  font-weight: bold;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu a{
+  font-size: 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  text-align: center;
+  color: #825a3c; 
+  background-color:#f7ebdf;
+  padding: 8px 12px;
+}
+
+.menu a:hover{
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.container{
+  width: 80%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+#formCliente, #formProduto, #formPedido{
+  background-color: #825a3c;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 850px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  gap: 10px;
+}
+
+input {
+  padding: 8px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  background-color: #0d3817;
+  color: #f7ebdf;
+  border: none;
+}
+
+button:hover{
+  background-color: #19692c;
+  transition: 0.3s;
+}
